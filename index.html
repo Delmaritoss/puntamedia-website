@@ -200,7 +200,9 @@
   .mobile-foot .btn{width:100%}
   .mobile-foot .lang{align-self:flex-start}
 
-  @media(max-width:880px){
+  /* the menu (6 links + HR labels, one line each) needs ~1170px; below that the burger takes over */
+  .nav-links .lnk,.nav-links .nav-cta{white-space:nowrap}
+  @media(max-width:1200px){
     .nav-links .lnk{display:none}
     .nav-links .nav-cta{display:none}
     .nav-links .lang{display:none}
@@ -208,7 +210,7 @@
     .burger{display:block}
     header.nav.is-scrolled .nav-in{height:58px}
   }
-  @media(min-width:881px){ .mobile-menu{display:none} }
+  @media(min-width:1201px){ .mobile-menu{display:none} }
   @media(prefers-reduced-motion:reduce){
     header.nav,.nav-shell,.nav-in,.mobile-menu,.burger span{transition:none}
   }
@@ -1021,6 +1023,7 @@
       <a class="lnk" href="#pricing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 12 22l-9-9V4a1 1 0 0 1 1-1h9l7.6 7.6a2 2 0 0 1 0 2.8z"/><path d="M7.6 7.6h.01"/></svg>Pricing</a>
       <a class="lnk" href="#faq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.2a3 3 0 0 1 5.8 1c0 2-2.9 3-2.9 3"/><path d="M12 17h.01"/></svg>FAQ</a>
       <a class="lnk" href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a>
+      <a class="lnk" href="3d-ads/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="m12 12 8-4.5M12 12v9M12 12 4 7.5"/></svg>3D Ads</a>
       <span class="nav-sep" aria-hidden="true"></span>
       <span class="lang">
         <button type="button" data-lang="en" aria-pressed="true">EN</button>
@@ -1042,6 +1045,7 @@
       <a class="mlnk" href="#pricing">Pricing</a>
       <a class="mlnk" href="#faq">FAQ</a>
       <a class="mlnk" href="#about">About</a>
+      <a class="mlnk" href="3d-ads/">3D Ads</a>
   </nav>
   <div class="mobile-foot">
     <span class="lang">
@@ -1669,6 +1673,7 @@
     <div>
       <div class="brand" style="font-size:21px"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8.4 3.6 25.8 12.9c1.7.9 1.7 3.3 0 4.2l-3.6 1.9c-4.2-2.3-8.9-3.4-13.8-3.4z" fill="#1C3A64"/><path d="M8.4 19.3c4.9 0 9.6 1.1 13.8 3.4l-10.7 5.7c-1.6.9-3.1-.4-3.1-2.1z" fill="#5A93BC"/></svg></span>Puntamedia</div>
       <div class="muted" style="margin-top:12px">Custom multilingual websites &middot; Half Croatian, half Italian</div>
+      <a class="foot-3d" href="3d-ads/" style="display:inline-block;margin-top:10px;color:var(--acc-bright);text-decoration:underline;text-underline-offset:3px">3D ads by Unbriefed</a>
     </div>
     <div class="socials">
       <a href="https://instagram.com/puntamedia.hr" target="_blank" rel="noopener" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
@@ -1880,7 +1885,7 @@
     burger.addEventListener('click', function(){ isOpen() ? close() : open(); });
     menu.addEventListener('click', function(e){ if(e.target.closest('a')) close(); });
     document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && isOpen()) close(); });
-    window.addEventListener('resize', function(){ if(window.innerWidth > 880 && isOpen()) close(); });
+    window.addEventListener('resize', function(){ if(window.innerWidth > 1200 && isOpen()) close(); });
   })();
 
 
@@ -2034,7 +2039,7 @@
   (function(){
     // Keyed on the English already in the markup, so the page is correct with JS off.
     var HR = {
-      "Work":"Radovi","Services":"Usluge","Pricing":"Cijene","About":"O meni","Start a project":"Započni projekt",
+      "Work":"Radovi","Services":"Usluge","Pricing":"Cijene","About":"O meni","3D Ads":"3D reklame","3D ads by Unbriefed":"3D reklame: Unbriefed","Start a project":"Započni projekt",
       "Web Design Studio":"Studio za web dizajn",
       "Websites your business deserves —":"Web stranice kakve vaš posao zaslužuje —",
       "designed around you, built to perform.":"osmišljene za vas, stvorene da donose goste.",
