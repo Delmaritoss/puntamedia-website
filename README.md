@@ -13,6 +13,7 @@ video/              i filmati della hero e il film "The Wave" (the-wave-1080p/72
 showcase/           le pagine dei progetti inventati, da cui escono gli screenshot
 fonts/              i font del sito, serviti da qui e non da Google (GDPR)
 worker/             il Worker di Cloudflare del modulo contatti (vedi worker/README.md)
+3d-ads/             Unbriefed, le reklame 3D: pagina a se' (EN/HR, noindex), sorgente in Learn V1/portfolio/site
 listino/            listino extra e automazioni in PDF (HR · EN · IT), rifatto da listino.py
 404.html            la pagina per gli indirizzi che non esistono
 robots.txt          cosa possono leggere i motori di ricerca (showcase/ escluso)

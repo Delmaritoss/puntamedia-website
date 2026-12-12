@@ -21,3 +21,10 @@
 
 /fonts/*
   Cache-Control: public, max-age=2592000, immutable
+
+# /3d-ads (Unbriefed): i filmati rifatti prendono un nome nuovo, come sopra.
+/3d-ads/media/*
+  Cache-Control: public, max-age=86400
+
+/3d-ads/fonts/*
+  Cache-Control: public, max-age=2592000, immutable
